@@ -7,6 +7,7 @@
 | 文件夹 | 内容 |
 |---|---|
 | `分析云平台/analysis-cloud-kit` | 用友分析云「故事板/看板」Skill + MCP Server 套件，用于《财务大数据分析与决策》课程的可视化看板自动化建设 |
+| `runner-task-answer` | 「数智实践教学平台」（runner_web）实训任务 Skill：查标准答案、核对判错原因、取应填数值与操作步骤 |
 
 ## analysis-cloud-kit 简介
 
