@@ -1,0 +1,22 @@
+{
+  "name": "analysis-cloud-storyboard-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP server for Yonyou Analysis Cloud storyboard (分镜) read/write operations",
+  "type": "commonjs",
+  "bin": {
+    "analysis-cloud-storyboard-mcp": "src/server.js"
+  },
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "files": [
+    "src",
+    "templates"
+  ]
+}

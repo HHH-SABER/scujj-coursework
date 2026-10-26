@@ -1,0 +1,724 @@
+{
+  "dataviewDsModel": {
+    "dirType": 0,
+    "bqcTable": {
+      "id": "5f5eb569-a860-40f0-bbc3-7a7484144817",
+      "code": "5f5eb569-a860-40f0-bbc3-7a7484144817",
+      "name": "北方稀土和中国稀土",
+      "tableType": 30,
+      "parentId": "proot",
+      "fields": [
+        {
+          "code": "zqdm",
+          "name": "证券代码",
+          "fieldType": "DIMENSION",
+          "dataType": "CHAR",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "gsmc",
+          "name": "公司名称",
+          "fieldType": "DIMENSION",
+          "dataType": "CHAR",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "bblx",
+          "name": "报表类型",
+          "fieldType": "DIMENSION",
+          "dataType": "CHAR",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "xmfl",
+          "name": "项目分类",
+          "fieldType": "DIMENSION",
+          "dataType": "CHAR",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "kmmc",
+          "name": "科目名称",
+          "fieldType": "DIMENSION",
+          "dataType": "CHAR",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "bbrq",
+          "name": "报表日期",
+          "fieldType": "DIMENSION",
+          "dataType": "DATETIME",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "nd",
+          "name": "年度",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "je",
+          "name": "金额",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "dw",
+          "name": "单位",
+          "fieldType": "DIMENSION",
+          "dataType": "CHAR",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "sjly",
+          "name": "数据来源",
+          "fieldType": "DIMENSION",
+          "dataType": "CHAR",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "yysr",
+          "name": "营业收入",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "yycb",
+          "name": "营业成本",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "ml",
+          "name": "毛利",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "mll",
+          "name": "毛利率",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "yffy",
+          "name": "研发费用",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "yffyl",
+          "name": "研发费用率",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "xsfy",
+          "name": "销售费用",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "glfy",
+          "name": "管理费用",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "cwfy",
+          "name": "财务费用",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "yylr",
+          "name": "营业利润",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "lrze",
+          "name": "利润总额",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "jlr",
+          "name": "净利润",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "gmjlr",
+          "name": "归母净利润",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "ssgdsy",
+          "name": "少数股东损益",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "jll",
+          "name": "净利率",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "gmjll",
+          "name": "归母净利率",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "zczj",
+          "name": "资产总计",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "fzhj",
+          "name": "负债合计",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "syzqyhj",
+          "name": "所有者权益合计",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "gmsyzqy",
+          "name": "归母所有者权益",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "zcfzl",
+          "name": "资产负债率",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "ROEqm",
+          "name": "ROE期末",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "jyxjlje",
+          "name": "经营现金流净额",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "tzxjlje",
+          "name": "投资现金流净额",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "czxjlje",
+          "name": "筹资现金流净额",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "xjjzje",
+          "name": "现金净增加额",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "qmxjye",
+          "name": "期末现金余额",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "jbmgsy",
+          "name": "基本每股收益",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "ystb",
+          "name": "营收同比",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "gmjltb",
+          "name": "归母净利同比",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        },
+        {
+          "code": "jyxjljlr",
+          "name": "经营现金流净利润",
+          "fieldType": "MEASURE",
+          "dataType": "NUMBER",
+          "length": 1000,
+          "hasLinkTo": false,
+          "linkToTable": null,
+          "linkToField": null
+        }
+      ],
+      "sqlParameters": [],
+      "fks": null,
+      "fieldLevels": [],
+      "fieldDirs": [],
+      "achieveType": "RealTime"
+    },
+    "dateFields": {
+      "bbrq": [
+        {
+          "code": "bbrq_year",
+          "name": "年_报表日期",
+          "dataType": "CHAR",
+          "fieldType": "DIMENSION",
+          "expression": "datepart(bbrq,'YYYY')",
+          "front_expression": null,
+          "origin": "sys"
+        },
+        {
+          "code": "bbrq_quarter",
+          "name": "季度_报表日期",
+          "dataType": "CHAR",
+          "fieldType": "DIMENSION",
+          "expression": "concat('Q',datepart(bbrq,'QQ'))",
+          "front_expression": null,
+          "origin": "sys"
+        },
+        {
+          "code": "bbrq_month",
+          "name": "月_报表日期",
+          "dataType": "CHAR",
+          "fieldType": "DIMENSION",
+          "expression": "datepart(bbrq,'MM')",
+          "front_expression": null,
+          "origin": "sys"
+        },
+        {
+          "code": "bbrq_week",
+          "name": "周_报表日期",
+          "dataType": "CHAR",
+          "fieldType": "DIMENSION",
+          "expression": "concat('W',datepart(bbrq,'WW'))",
+          "front_expression": null,
+          "origin": "sys"
+        },
+        {
+          "code": "bbrq_day",
+          "name": "日_报表日期",
+          "dataType": "CHAR",
+          "fieldType": "DIMENSION",
+          "expression": "datepart(bbrq,'DD')",
+          "front_expression": null,
+          "origin": "sys"
+        },
+        {
+          "code": "bbrq_hour",
+          "name": "时_报表日期",
+          "dataType": "CHAR",
+          "fieldType": "DIMENSION",
+          "expression": "datepart(bbrq,'HH')",
+          "front_expression": null,
+          "origin": "sys"
+        },
+        {
+          "code": "bbrq_minute",
+          "name": "分_报表日期",
+          "dataType": "CHAR",
+          "fieldType": "DIMENSION",
+          "expression": "datepart(bbrq,'MI')",
+          "front_expression": null,
+          "origin": "sys"
+        },
+        {
+          "code": "bbrq_second",
+          "name": "秒_报表日期",
+          "dataType": "CHAR",
+          "fieldType": "DIMENSION",
+          "expression": "datepart(bbrq,'SS')",
+          "front_expression": null,
+          "origin": "sys"
+        }
+      ]
+    },
+    "drillLevels": null,
+    "funcField": null,
+    "groupFields": null,
+    "otherNames": null,
+    "fieldType": null,
+    "fieldDirInfos": null,
+    "funcFieldsDependFields": {},
+    "allFuncFields": [
+      {
+        "code": "bbrq_year",
+        "name": "年_报表日期",
+        "dataType": "CHAR",
+        "fieldType": "DIMENSION",
+        "expression": "datepart(bbrq,'YYYY')",
+        "front_expression": null,
+        "origin": "sys"
+      },
+      {
+        "code": "bbrq_quarter",
+        "name": "季度_报表日期",
+        "dataType": "CHAR",
+        "fieldType": "DIMENSION",
+        "expression": "concat('Q',datepart(bbrq,'QQ'))",
+        "front_expression": null,
+        "origin": "sys"
+      },
+      {
+        "code": "bbrq_month",
+        "name": "月_报表日期",
+        "dataType": "CHAR",
+        "fieldType": "DIMENSION",
+        "expression": "datepart(bbrq,'MM')",
+        "front_expression": null,
+        "origin": "sys"
+      },
+      {
+        "code": "bbrq_week",
+        "name": "周_报表日期",
+        "dataType": "CHAR",
+        "fieldType": "DIMENSION",
+        "expression": "concat('W',datepart(bbrq,'WW'))",
+        "front_expression": null,
+        "origin": "sys"
+      },
+      {
+        "code": "bbrq_day",
+        "name": "日_报表日期",
+        "dataType": "CHAR",
+        "fieldType": "DIMENSION",
+        "expression": "datepart(bbrq,'DD')",
+        "front_expression": null,
+        "origin": "sys"
+      },
+      {
+        "code": "bbrq_hour",
+        "name": "时_报表日期",
+        "dataType": "CHAR",
+        "fieldType": "DIMENSION",
+        "expression": "datepart(bbrq,'HH')",
+        "front_expression": null,
+        "origin": "sys"
+      },
+      {
+        "code": "bbrq_minute",
+        "name": "分_报表日期",
+        "dataType": "CHAR",
+        "fieldType": "DIMENSION",
+        "expression": "datepart(bbrq,'MI')",
+        "front_expression": null,
+        "origin": "sys"
+      },
+      {
+        "code": "bbrq_second",
+        "name": "秒_报表日期",
+        "dataType": "CHAR",
+        "fieldType": "DIMENSION",
+        "expression": "datepart(bbrq,'SS')",
+        "front_expression": null,
+        "origin": "sys"
+      }
+    ]
+  },
+  "location": null,
+  "dataview": {
+    "parentId": "8e8ce626-80b0-451f-94d8-ef7687705453",
+    "chartType": "bar",
+    "subType": null,
+    "dimension": {
+      "dimensionItems": [
+        {
+          "fieldCode": "gsmc",
+          "alias": null,
+          "sortType": "None",
+          "sortValues": null,
+          "sortByItem": null,
+          "isFunc": false,
+          "showName": "公司名称",
+          "visible": 1,
+          "orderBy": 0,
+          "tablePosition": null,
+          "isCol": false,
+          "dateType": "NONE",
+          "levelCode": null,
+          "isMerge": false,
+          "mergeGroupVO": null,
+          "dataFormat": null
+        },
+        {
+          "fieldCode": "bbrq_year",
+          "alias": null,
+          "sortType": "None",
+          "sortValues": null,
+          "sortByItem": null,
+          "isFunc": true,
+          "showName": "年_报表日期",
+          "visible": 1,
+          "orderBy": 0,
+          "tablePosition": null,
+          "isCol": false,
+          "dateType": "NONE",
+          "levelCode": null,
+          "isMerge": false,
+          "mergeGroupVO": null,
+          "dataFormat": null
+        }
+      ]
+    },
+    "apendFields": [],
+    "measure": {
+      "measureItems": [
+        {
+          "fieldCode": "yysr",
+          "alias": "yysr_1",
+          "sortType": "Asc",
+          "sortValues": null,
+          "sortByItem": null,
+          "isFunc": false,
+          "showName": "营业收入",
+          "visible": 1,
+          "orderBy": 0,
+          "tablePosition": null,
+          "aggType": "SUM",
+          "percent": 2,
+          "dataFormat": "{\"scale\":100000000,\"prefix\":null,\"postfix\":\"亿元\",\"commaStyle\":true}",
+          "ismain": true,
+          "axisType": "bar",
+          "innerDimension": null,
+          "innerDisplay": "number",
+          "advanceCalcType": "NONE",
+          "advanceCalcVO": null
+        }
+      ]
+    },
+    "filter": {
+      "dataviewFilterItems": []
+    },
+    "color": "{\"colorItems\":[{\"spectrumId\":\"513589b6-5e4d-46ae-8384-5333fe761163\",\"alias\":\"yysr_1\",\"fieldCode\":\"yysr\",\"type\":\"existedMes\",\"color\":\"rgba(0,179,158,1)\"}]}",
+    "series": null,
+    "subline": {
+      "sublines": "{\"sublineItems\":[]}"
+    },
+    "display": "{\"separator\":{\"show\":false,\"value\":\"\"},\"entirePrefix\":{\"show\":false,\"value\":\"\"},\"entirePostfix\":{\"show\":false,\"value\":\"\"},\"tableTopN\":0,\"title\":\"\",\"showLabel\":true,\"showLegend\":{\"show\":true,\"position\":\"bottom\"},\"showItemNum\":{\"show\":true,\"value\":50,\"showOthers\":false},\"showLastItem\":{\"show\":false,\"value\":null,\"showOthers\":false},\"showRowTotal\":true,\"showColTotal\":true,\"rowSumName\":\"\",\"rowSumAggTypes\":null,\"rowSumStyle\":{\"enabled\":false,\"bgColor\":\"#ffffff\",\"fontColor\":\"#555555\",\"fontSize\":12,\"fontWeight\":\"normal\"},\"colSumName\":null,\"colSumAggTypes\":null,\"colSumStyle\":{\"enabled\":false,\"bgColor\":\"#ffffff\",\"fontColor\":\"#555555\",\"fontSize\":12,\"fontWeight\":\"normal\"},\"showCrossTotal\":true,\"showIndicatorTitle\":true,\"forcePagination\":false,\"showPagination\":true,\"pageSize\":100,\"showXLabel\":{\"show\":true,\"rotate\":0},\"showYLabel\":true,\"showYLabelSec\":true,\"showXaxisLine\":true,\"showYaxisLine\":true,\"showYaxisLineSec\":true,\"showGuageTick\":true,\"showGuageTickBig\":true,\"showGuageLabel\":true,\"showGuageMesName\":true,\"showVisualMap\":true,\"statistic\":{\"sum\":false,\"min\":false,\"max\":false,\"average\":false,\"number\":false},\"showRadarLabel\":true,\"showFourQuadrants\":{\"show\":true,\"xAxisValue\":null,\"xAxisValueAuto\":true,\"yAxisValue\":null,\"yAxisValueAuto\":true},\"showDimLabel\":true,\"showValueLabel\":false,\"showPercentLabel\":false,\"piePercent\":2,\"dataFormat\":{\"percent\":2,\"commaStyle\":false},\"secDataFormat\":{\"percent\":2,\"commaStyle\":false},\"showChartTotal\":{\"show\":true,\"value\":null}}",
+    "axis": {
+      "axis": "{\"axisConfig\":[{\"title\":\"\",\"unit\":\"\",\"maxValue\":300000,\"minValue\":0,\"showSecondaryAxisConf\":true,\"minValueAuto\":true,\"maxValueAuto\":true,\"showBriefly\":true,\"splitNumber\":{\"show\":false,\"value\":5},\"percent\":2,\"isThousand\":false},{\"title\":\"\",\"unit\":\"\",\"maxValue\":null,\"minValue\":null,\"minValueAuto\":true,\"showBriefly\":true,\"maxValueAuto\":true,\"splitNumber\":{\"show\":false,\"value\":5},\"percent\":2,\"isThousand\":false},{\"title\":\"\",\"unit\":\"\",\"maxValue\":null,\"minValue\":null,\"minValueAuto\":true,\"showBriefly\":true,\"maxValueAuto\":true,\"splitNumber\":{\"show\":false,\"value\":5}}],\"gauge\":{\"unit\":\"\",\"maxValue\":null,\"maxValueAuto\":true,\"minValue\":null,\"minValueAuto\":true,\"showBriefly\":true,\"splitNumber\":{\"show\":false,\"value\":5},\"color\":{\"type\":\"ratio\",\"items\":[[null,null,\"#21a0d8\"]]},\"startAngle\":180,\"endAngle\":0,\"showPointer\":true,\"axisLineWidth\":20,\"titlePositionX\":0,\"titlePositionY\":60,\"valuePositionX\":0,\"valuePositionY\":40,\"valueFontSize\":10,\"distance\":5},\"radar\":{\"splitNumber\":{\"show\":false,\"value\":5},\"max\":[],\"min\":{\"value\":0,\"auto\":true}},\"progress\":{\"color\":{\"type\":\"ratio\",\"items\":[[null,null,\"#21a0d8\",\"#21a0d8\"]]}}}"
+    },
+    "condition": {
+      "condformat": "{\"mesConds\":[]}"
+    },
+    "dial": null,
+    "ext_info": "{\"tableConfig\":{\"time\":0},\"autoRefresh\":{\"time\":0},\"threeConfig\":{\"editor\":null,\"editorPath\":null,\"editorJson\":null,\"rotation\":{\"xEnable\":true,\"yEnable\":true},\"views\":[]},\"chinaMap\":{\"mapItems\":[],\"notMatchedItemNumber\":0,\"mapBgColor\":{\"normal\":{\"color\":\"rgba(199, 206, 217, 1)\",\"opacity\":1},\"emphasis\":{\"color\":\"rgba(10, 125, 191, 1)\",\"opacity\":1}}},\"provinceVectorMap\":{\"mapItems\":[],\"notMatchedItemNumber\":0,\"provinces\":[],\"province\":null,\"mapBgColor\":{\"normal\":{\"color\":\"rgba(199, 206, 217, 1)\",\"opacity\":1},\"emphasis\":{\"color\":\"rgba(10, 125, 191, 1)\",\"opacity\":1}}},\"scatterChinaMap\":{\"mapItems\":[],\"notMatchedItemNumber\":0,\"mapBgColor\":{\"normal\":{\"color\":\"rgba(199, 206, 217, 1)\",\"opacity\":1},\"emphasis\":{\"color\":\"rgba(199, 206, 217, 1)\",\"opacity\":1}}},\"worldMap\":{\"mapItems\":[],\"notMatchedItemNumber\":0,\"mapBgColor\":{\"normal\":{\"color\":\"rgba(199, 206, 217, 1)\",\"opacity\":1},\"emphasis\":{\"color\":\"rgba(10, 125, 191, 1)\",\"opacity\":1}}},\"geolines\":{\"mapItems\":[],\"notMatchedItemNumber\":0,\"mapBgColor\":{\"normal\":{\"color\":\"rgba(199, 206, 217, 1)\",\"opacity\":1},\"emphasis\":{\"color\":\"rgba(199, 206, 217, 1)\",\"opacity\":1}}},\"baiduMap\":{\"pinStyleNum\":0,\"pinStyle\":\"circle\",\"center\":[116.3,39.9],\"zoom\":4},\"filter\":[],\"vizOptions\":{\"yAxisSplitNumber\":null},\"prediction\":{\"period\":6,\"periodSaved\":6,\"lastRunTime\":\"无\",\"lastRunSnapshot\":null},\"regression\":{\"stringFeature\":[],\"doubleFeature\":[],\"lastRunSnapshot\":null},\"wordCloud\":{\"isSplitWord\":false},\"drill\":{\"vizs\":[],\"provinceVectorMaps\":{}},\"bullet\":{\"backgroundColor\":{\"bad\":\"#fe706a\",\"good\":\"#ffc107\",\"excellent\":\"#00b39e\"}},\"histogram\":{\"binsCtrlType\":0,\"binsNumber\":3,\"binsWidth\":10,\"firstBinPosition\":10},\"pictorialBar\":{\"imageUrl\":null},\"customOptionsCode\":\"//在此可以直接修改option内容,如://option.title.text='订单数量';\\n//以下为可访问变量:\\n//console.log('echarts object',echarts);\\n//console.log('执行数据',execData);\\n//console.log('可视化模型',viz);\\n//console.log('格式化数据',viz.transferedData);\\n//console.log('宽高缩放比',getScalingRatio());\\n//可调用adaptSize()对字体自适应,如://option.title.textStyle.fontSize = adaptSize(12)\\n//console.log('文本执行数据',viz.execData);\\n                        \"}",
+    "warning": {
+      "warningType": 0,
+      "warningTime": 0,
+      "warningItems": [],
+      "warningSchd": null,
+      "validate": false
+    },
+    "dataMiningType": "none",
+    "dataMining": null,
+    "back": false,
+    "newFilter": [
+      {
+        "type": "item",
+        "realExpression": "",
+        "fieldCode": "",
+        "expression": "",
+        "dsUid": "",
+        "dsPuid": "",
+        "dsType": 0,
+        "systemValue": [
+          ""
+        ],
+        "selfDefineUid": "",
+        "topN": 0,
+        "items": [],
+        "func": false,
+        "fieldExpression": null,
+        "fieldName": ""
+      }
+    ],
+    "version": 70500,
+    "name": "总资产周转天数分析",
+    "drillLevelExec": null,
+    "imageInfo": null,
+    "createTime": "2026-10-26 20:08:02",
+    "modifiedTime": "2026-10-26 20:08:02",
+    "pager": null,
+    "needUpdate4Theme": false,
+    "uid": "12dce045-dbaa-40b8-bd04-ac6b316ccf12"
+  },
+  "resultTable": null,
+  "linkage": null,
+  "outLink": null,
+  "outLinkByTrigger": null,
+  "linkageByTrigger": null,
+  "type": "datavizComponent",
+  "userStyle": null,
+  "defaultSet": [],
+  "version": 0,
+  "uid": "12dce045-dbaa-40b8-bd04-ac6b316ccf12"
+}
