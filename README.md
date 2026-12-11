@@ -1,4 +1,4 @@
-# SCUJJ-College
+# scujj-coursework
 
 四川大学锦江学院 · 课程项目资产总仓库。
 
